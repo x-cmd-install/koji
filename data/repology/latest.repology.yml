@@ -1,3 +1,14 @@
+- repo: epel_8
+  srcname: koji
+  visiblename: koji
+  version: 1.35.3
+  origversion: 1.35.3-4.el8
+  status: outdated
+  summary: Build system tools
+  licenses:
+    - LGPL-2.1-only AND GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: aur
   srcname: koji
   binname: koji
@@ -20,17 +31,6 @@
   summary: Build system tools
   licenses:
     - LGPLv2 and GPLv2+
-  categories:
-    - Unspecified
-- repo: epel_8
-  srcname: koji
-  visiblename: koji
-  version: 1.35.3
-  origversion: 1.35.3-4.el8
-  status: outdated
-  summary: Build system tools
-  licenses:
-    - LGPL-2.1-only AND GPL-2.0-or-later
   categories:
     - Unspecified
 - repo: epel_9
@@ -84,6 +84,32 @@
   categories:
     - Unspecified
 - repo: fedora_40
+  subrepo: release
+  srcname: koji
+  binnames:
+    - koji
+    - python3-koji
+    - python3-koji-cli-plugins
+    - koji-hub
+    - python3-koji-hub
+    - koji-hub-plugins
+    - python3-koji-hub-plugins
+    - koji-builder-plugins
+    - koji-builder
+    - koji-vm
+    - koji-utils
+    - koji-web
+    - python3-koji-web
+  visiblename: koji
+  version: 1.34.0
+  origversion: 1.34.0-3.fc40
+  status: legacy
+  summary: Build system tools
+  licenses:
+    - LGPLv2 and GPLv2+
+  categories:
+    - Unspecified
+- repo: fedora_40
   subrepo: updates
   srcname: koji
   binnames:
@@ -109,8 +135,8 @@
     - LicenseRef-Callaway-LGPLv2 AND GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_40
-  subrepo: release
+- repo: fedora_41
+  subrepo: updates
   srcname: koji
   binnames:
     - koji
@@ -127,12 +153,12 @@
     - koji-web
     - python3-koji-web
   visiblename: koji
-  version: 1.34.0
-  origversion: 1.34.0-3.fc40
-  status: legacy
+  version: 1.35.2
+  origversion: 1.35.2-1.fc41
+  status: outdated
   summary: Build system tools
   licenses:
-    - LGPLv2 and GPLv2+
+    - LGPL-2.1-only AND GPL-2.0-or-later
   categories:
     - Unspecified
 - repo: fedora_41
@@ -159,44 +185,6 @@
   summary: Build system tools
   licenses:
     - LicenseRef-Callaway-LGPLv2 AND GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: nix_stable_26_11
-  srcname: koji
-  visiblename: koji
-  version: 3.4.0
-  origversion: null
-  status: newest
-  summary: Interactive CLI for creating conventional commits
-  maintainers:
-    - bytesudoer@gmail.com
-    - weethet@github
-  licenses:
-    - MIT
-- repo: fedora_41
-  subrepo: updates
-  srcname: koji
-  binnames:
-    - koji
-    - python3-koji
-    - python3-koji-cli-plugins
-    - koji-hub
-    - python3-koji-hub
-    - koji-hub-plugins
-    - python3-koji-hub-plugins
-    - koji-builder-plugins
-    - koji-builder
-    - koji-vm
-    - koji-utils
-    - koji-web
-    - python3-koji-web
-  visiblename: koji
-  version: 1.35.2
-  origversion: 1.35.2-1.fc41
-  status: outdated
-  summary: Build system tools
-  licenses:
-    - LGPL-2.1-only AND GPL-2.0-or-later
   categories:
     - Unspecified
 - repo: fedora_42
@@ -304,32 +292,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: koji
-  binnames:
-    - koji
-    - python3-koji
-    - python3-koji-cli-plugins
-    - koji-hub
-    - python3-koji-hub
-    - koji-hub-plugins
-    - python3-koji-hub-plugins
-    - koji-builder-plugins
-    - koji-builder
-    - koji-vm
-    - koji-utils
-    - koji-web
-    - python3-koji-web
-  visiblename: koji
-  version: 1.36.1
-  origversion: 1.36.1-1.fc44
-  status: outdated
-  summary: Build system tools
-  licenses:
-    - LGPL-2.1-only AND GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: koji
   binnames:
@@ -350,6 +312,32 @@
   version: 1.35.3
   origversion: 1.35.3-9.fc44
   status: legacy
+  summary: Build system tools
+  licenses:
+    - LGPL-2.1-only AND GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: koji
+  binnames:
+    - koji
+    - python3-koji
+    - python3-koji-cli-plugins
+    - koji-hub
+    - python3-koji-hub
+    - koji-hub-plugins
+    - python3-koji-hub-plugins
+    - koji-builder-plugins
+    - koji-builder
+    - koji-vm
+    - koji-utils
+    - koji-web
+    - python3-koji-web
+  visiblename: koji
+  version: 1.36.1
+  origversion: 1.36.1-1.fc44
+  status: outdated
   summary: Build system tools
   licenses:
     - LGPL-2.1-only AND GPL-2.0-or-later
@@ -399,8 +387,8 @@
     - koji-web
     - python3-koji-web
   visiblename: koji
-  version: 1.36.1
-  origversion: 1.36.1-3.fc45
+  version: 1.37.0
+  origversion: 1.37.0-1.fc46
   status: outdated
   summary: Build system tools
   licenses:
@@ -525,6 +513,18 @@
     - weethet@github
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: koji
+  visiblename: koji
+  version: 3.4.0
+  origversion: null
+  status: newest
+  summary: Interactive CLI for creating conventional commits
+  maintainers:
+    - bytesudoer@gmail.com
+    - weethet@github
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: koji
   visiblename: koji
@@ -537,8 +537,21 @@
     - weethet@github
   licenses:
     - MIT
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
+- repo: vaur
+  srcname: koji
+  binname: koji
+  visiblename: koji
+  version: 1.27.0
+  origversion: 1.27.0-1
+  status: outdated
+  summary: shared libraries and the command-line interface for building and tracking RPMS
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - GPL2
+    - LGPL2.1
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
   srcname: koji
   binnames:
     - koji-common
@@ -555,8 +568,8 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
   srcname: koji
   binnames:
     - koji-common
