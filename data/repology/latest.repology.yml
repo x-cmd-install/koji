@@ -1,14 +1,27 @@
-- repo: epel_8
+- repo: nix_stable_25_05
   srcname: koji
   visiblename: koji
-  version: 1.35.3
-  origversion: 1.35.3-4.el8
+  version: 3.2.0
+  origversion: null
   status: outdated
-  summary: Build system tools
+  summary: Interactive CLI for creating conventional commits
+  maintainers:
+    - bytesudoer@gmail.com
+    - weethet@github
   licenses:
-    - LGPL-2.1-only AND GPL-2.0-or-later
-  categories:
-    - Unspecified
+    - MIT
+- repo: nix_stable_25_11
+  srcname: koji
+  visiblename: koji
+  version: 3.2.0
+  origversion: null
+  status: outdated
+  summary: Interactive CLI for creating conventional commits
+  maintainers:
+    - bytesudoer@gmail.com
+    - weethet@github
+  licenses:
+    - MIT
 - repo: aur
   srcname: koji
   binname: koji
@@ -31,6 +44,17 @@
   summary: Build system tools
   licenses:
     - LGPLv2 and GPLv2+
+  categories:
+    - Unspecified
+- repo: epel_8
+  srcname: koji
+  visiblename: koji
+  version: 1.35.3
+  origversion: 1.35.3-4.el8
+  status: outdated
+  summary: Build system tools
+  licenses:
+    - LGPL-2.1-only AND GPL-2.0-or-later
   categories:
     - Unspecified
 - repo: epel_9
@@ -466,41 +490,6 @@
     - bytesudoer@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: koji
-  visiblename: koji
-  version: 2.2.0
-  origversion: null
-  status: outdated
-  summary: Interactive CLI for creating conventional commits
-  maintainers:
-    - bytesudoer@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: koji
-  visiblename: koji
-  version: 3.2.0
-  origversion: null
-  status: outdated
-  summary: Interactive CLI for creating conventional commits
-  maintainers:
-    - bytesudoer@gmail.com
-    - weethet@github
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: koji
-  visiblename: koji
-  version: 3.2.0
-  origversion: null
-  status: outdated
-  summary: Interactive CLI for creating conventional commits
-  maintainers:
-    - bytesudoer@gmail.com
-    - weethet@github
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: koji
   visiblename: koji
@@ -550,6 +539,17 @@
   licenses:
     - GPL2
     - LGPL2.1
+- repo: nix_stable_24_11
+  srcname: koji
+  visiblename: koji
+  version: 2.2.0
+  origversion: null
+  status: outdated
+  summary: Interactive CLI for creating conventional commits
+  maintainers:
+    - bytesudoer@gmail.com
+  licenses:
+    - MIT
 - repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: koji
